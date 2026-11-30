@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "mcai",
+  "version": "${version}",
+  "name": "AI Companion",
+  "description": "Chat with an LLM inside Minecraft and run whitelisted actions.",
+  "authors": [
+    "course demo"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.mcai.AiCompanionMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.20.1",
+    "java": ">=17"
+  }
+}
